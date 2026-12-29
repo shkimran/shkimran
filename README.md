@@ -61,13 +61,25 @@ I enjoy transforming ideas and designs into beautiful, responsive, and user-frie
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shkimran&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <!-- GitHub Stats -->
+  <img width="49%"
+    src="https://github-stats-extended.vercel.app/api?username=shkimran&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    alt="GitHub Stats"
+  />
 
-<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=shkimran&theme=tokyonight&hide_border=true" />
+  <!-- GitHub Streak -->
+  <img width="49%"
+    src="https://streak-stats.demolab.com/?user=shkimran&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 
-<br/>
+  <br/><br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shkimran&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <!-- Top Languages -->
+  <img width="45%"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=shkimran&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Top Languages"
+  />
 
 </div>
 
