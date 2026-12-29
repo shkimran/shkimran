@@ -1,27 +1,115 @@
-<!-- <img src="https://i.pinimg.com/originals/0f/25/e4/0f25e4668c1c7740b5ed41835339d67f.gif" alt="banner"/> -->
-<h1 align="center">Hi 👋, I'm Imran Shaikh</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-<img src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif" alt="gif"/>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shkimran&label=Profile%20views&color=0e75b6&style=flat" alt="shkimran" /> </p>
+ 
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shkimran" alt="shkimran" /></a> </p>
+<a href="https://github.com/shkimran">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Imran%20Shaikh&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Frontend%20Developer%20%7C%20React%20%26%20Next.js&descSize=18&descAlignY=55" width="100%" />
+</a>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Imran+Shaikh+%F0%9F%91%8B;Frontend+Developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Building+Modern+Web+Experiences;React+%7C+Next.js+%7C+JavaScript;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG" />
 
-- 💬 Ask me about **javascript, reactjs,css, scss boostrap, materail ui, tailwind css**
+<br/>
 
-- 📫 How to reach me **imranshk.ek@gmail.com**
+<a href="https://github.com/shkimran">
+  <img src="https://komarev.com/ghpvc/?username=shkimran&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+</a>
+<a href="https://github.com/shkimran?tab=followers">
+  <img src="https://img.shields.io/github/followers/shkimran?label=Followers&style=for-the-badge&color=blue" alt="Followers"/>
+</a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/imran-shaikh-698015186" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="skimranpatel@gmail.com" height="30" width="40" /></a>
-<a href="https://instagram.com/sk_imran.07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sk_imran.07" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shkimran&show_icons=true&locale=en&layout=compact" alt="shkimran" /></p>
+## 👨‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shkimran&show_icons=true&locale=en" alt="shkimran" /></p>
+Hi! I'm **Imran Shaikh**, a passionate Frontend Developer from India 🇮🇳
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shkimran&" alt="shkimran" /></p>
+I enjoy transforming ideas and designs into beautiful, responsive, and user-friendly web applications.
+
+- 💻 Experienced in building modern web applications using **React.js and Next.js**.
+- 🎨 Passionate about clean UI, responsive designs, and great user experiences.
+- ⚡ Focused on performance optimization and reusable components.
+- 🔌 Experienced in REST API integration and state management.
+- 📱 Also explore React Native and mobile application development.
+- 🌱 Always learning, building, and exploring new technologies.
+- 💬 Ask me about **JavaScript, React.js, Next.js, Redux, MUI, Tailwind CSS**.
+- 📫 Reach me at **imranshk.ek@gmail.com**.
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,redux,ts" />
+
+### UI & Styling
+
+<img src="https://skillicons.dev/icons?i=tailwind,bootstrap,sass,materialui,figma" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,firebase,mysql" />
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shkimran&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=shkimran&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shkimran&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=shkimran&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="mailto:imranshk.ek@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/imran-shaikh-698015186">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://instagram.com/sk_imran.07">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://github.com/shkimran">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+**"Great things are built one line of code at a time."** 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+
+</div>
